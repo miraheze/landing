@@ -411,6 +411,8 @@
                                 title="Facebook"><i class="fab fa-facebook-f"></i></a>
                             <a class="btn btn-outline-light btn-social" href="https://twitter.com/miraheze"><i
                                     class="fab fa-twitter" title="Twitter"></i></a>
+                            <a class="btn btn-outline-light btn-social" href="https://www.youtube.com/@MirahezeOfficial"
+                                title="YouTube"><i class="fab fa-youtube"></i></a>
                             <a class="btn btn-outline-light btn-social" href="https://github.com/miraheze"><i
                                     class="fab fa-github" title="GitHub"></i></a>
                             <a class="btn btn-outline-light btn-social" href="https://miraheze.org/discord"><i
