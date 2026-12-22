@@ -43,8 +43,8 @@
     <link rel="preload" href="webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
 
     <!-- Icon Font Stylesheet -->
-    <link rel="preload" href="https://foundation.wikitide.org/css/fonts.min.v1.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
-    <noscript><link rel="stylesheet" href="https://foundation.wikitide.org/css/fonts.min.v1.css" /></noscript>
+    <link rel="preload" href="https://foundation.wikitide.org/css/fonts.min.v2.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link rel="stylesheet" href="https://foundation.wikitide.org/css/fonts.min.v2.css" /></noscript>
 
     <!-- Customized Bootstrap Stylesheet -->
     <link href="https://foundation.wikitide.org/css/bootstrap.min.v1.css" rel="stylesheet" />
