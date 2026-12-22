@@ -43,8 +43,8 @@
     <link rel="preload" href="webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
 
     <!-- Icon Font Stylesheet -->
-    <link rel="preload" href="https://foundation.wikitide.org/css/fonts.min.v1.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
-    <noscript><link rel="stylesheet" href="https://foundation.wikitide.org/css/fonts.min.v1.css" /></noscript>
+    <link rel="preload" href="https://foundation.wikitide.org/css/fonts.min.v2.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link rel="stylesheet" href="https://foundation.wikitide.org/css/fonts.min.v2.css" /></noscript>
 
     <!-- Customized Bootstrap Stylesheet -->
     <link href="https://foundation.wikitide.org/css/bootstrap.min.v1.css" rel="stylesheet" />
@@ -160,6 +160,8 @@
                                 title="Facebook"><i class="fab fa-facebook-f"></i></a>
                             <a class="btn btn-outline-light btn-social" href="https://twitter.com/miraheze"><i
                                     class="fab fa-twitter" title="Twitter"></i></a>
+                            <a class="btn btn-outline-light btn-social" href="https://www.youtube.com/@MirahezeOfficial"
+                                title="YouTube"><i class="fab fa-youtube"></i></a>
                             <a class="btn btn-outline-light btn-social" href="https://github.com/miraheze"><i
                                     class="fab fa-github" title="GitHub"></i></a>
                             <a class="btn btn-outline-light btn-social" href="https://miraheze.org/discord"><i
