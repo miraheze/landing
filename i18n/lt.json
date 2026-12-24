@@ -1,6 +1,7 @@
 {
 	"@metadata": {
 		"authors": [
+			"Hugo.arg",
 			"Nokeoo",
 			"Pavel1513"
 		]
@@ -31,6 +32,7 @@
 	"footer-facebook-title": "\"Facebook\"",
 	"footer-twitter-title": "\"Twitter\"",
 	"footer-discord-title": "\"Discord\"",
+	"footer-youtube-title": "„YouTube“",
 	"back-to-top-title": "Grįžti į viršų",
 	"help-center": "Pagalbos centras",
 	"home": "Pradžia",
